@@ -1,2 +1,3 @@
-# lite-devops-toolkit-treh
-A DevOps automation toolkit for modern development workflows
+# Lite Devops Toolkit Treh
+
+A DevOps automation toolkit for modern development workflows.
